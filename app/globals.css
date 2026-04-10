@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root,
+html[data-theme="light"] {
+  --background: #f8f6f2;
+  --foreground: #0a0a0a;
+  --muted: #6b6963;
+  --border: #e8e4dc;
+  --surface: rgba(255, 255, 255, 0.4);
+  --accent: #1f3fff;
+}
+
+html[data-theme="dark"] {
+  --background: #0b0b0d;
+  --foreground: #ededed;
+  --muted: #8a8a92;
+  --border: #1f1f24;
+  --surface: rgba(255, 255, 255, 0.03);
+  --accent: #7a8cff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-surface: var(--surface);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-instrument-serif);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 250ms ease, color 250ms ease;
+}
+
+::selection {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+a {
+  transition: color 150ms ease, opacity 150ms ease;
+}
