@@ -10,8 +10,8 @@ export const revalidate = 3600;
 
 export default function Home() {
   return (
-    <main className="mx-auto min-h-screen max-w-6xl px-6 md:px-12 lg:px-16">
-      <div className="lg:flex lg:gap-16">
+    <main className="mx-auto min-h-screen max-w-6xl px-4 sm:px-6 md:px-12 lg:px-16">
+      <div className="lg:flex lg:items-start lg:gap-16">
         <Sidebar />
         <div className="lg:w-[58%] lg:py-24">
           <About />

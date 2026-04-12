@@ -19,7 +19,7 @@ export async function GitHubStats() {
   const signals = await getGitHubSignals();
 
   return (
-    <section id="github" className="scroll-mt-24 py-24">
+    <section id="github" className="scroll-mt-24 py-10 lg:py-24">
       <FadeIn>
         <div className="mb-8 flex items-baseline justify-between">
           <h2 className="text-xs uppercase tracking-[0.22em] text-[color:var(--muted)]">
@@ -59,20 +59,20 @@ export async function GitHubStats() {
                     <Link
                       href={item.url}
                       target="_blank"
-                      className="group flex items-start justify-between gap-4"
+                      className="group flex items-start justify-between gap-3 sm:gap-4"
                     >
-                      <div className="min-w-0">
-                        <p className="truncate font-mono text-[11px] uppercase tracking-[0.14em] text-[color:var(--muted)]">
+                      <div className="min-w-0 flex-1">
+                        <p className="truncate font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.14em] text-[color:var(--muted)]">
                           <span className="mr-2 text-[color:var(--accent)]">
                             {item.kind}
                           </span>
                           {item.repo}
                         </p>
-                        <p className="mt-1 truncate text-[15px] text-foreground group-hover:text-[color:var(--accent)]">
+                        <p className="mt-1 truncate text-[14px] sm:text-[15px] text-foreground group-hover:text-[color:var(--accent)]">
                           {item.message}
                         </p>
                       </div>
-                      <span className="shrink-0 font-mono text-[11px] text-[color:var(--muted)]">
+                      <span className="shrink-0 font-mono text-[10px] sm:text-[11px] text-[color:var(--muted)]">
                         {timeAgo(item.when)}
                       </span>
                     </Link>
@@ -90,7 +90,7 @@ export async function GitHubStats() {
 function Stat({ label, value }: { label: string; value: number }) {
   return (
     <div className="rounded-lg border border-[color:var(--border)] bg-[color:var(--surface)] p-5">
-      <div className="font-serif text-4xl">{value}</div>
+      <div className="font-serif text-3xl sm:text-4xl">{value}</div>
       <div className="mt-1 font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--muted)]">
         {label}
       </div>

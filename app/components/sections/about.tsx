@@ -2,12 +2,12 @@ import { FadeIn } from "../fade-in";
 
 export function About() {
   return (
-    <section id="about" className="scroll-mt-24 py-24 first:pt-0">
+    <section id="about" className="scroll-mt-24 py-10 first:pt-0 lg:py-24">
       <FadeIn>
         <h2 className="mb-6 text-xs uppercase tracking-[0.22em] text-[color:var(--muted)]">
           About
         </h2>
-        <div className="space-y-5 text-[17px] leading-relaxed text-foreground/85">
+        <div className="space-y-5 text-[15px] sm:text-[17px] leading-relaxed text-foreground/85">
           <p>
             I spent the last year at{" "}
             <span className="text-foreground">Skylark</span>, an Amsterdam MVP

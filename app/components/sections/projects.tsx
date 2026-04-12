@@ -5,7 +5,7 @@ import { FadeIn } from "../fade-in";
 
 export function Projects() {
   return (
-    <section id="projects" className="scroll-mt-24 py-24">
+    <section id="projects" className="scroll-mt-24 py-10 lg:py-24">
       <FadeIn>
         <h2 className="mb-8 text-xs uppercase tracking-[0.22em] text-[color:var(--muted)]">
           Projects
@@ -15,12 +15,12 @@ export function Projects() {
         {projects.map((p, i) => {
           const href = p.href ?? p.repo;
           const Body = (
-            <div className="grid gap-3 rounded-lg border border-transparent px-4 py-6 transition-colors hover:border-[color:var(--border)] hover:bg-[color:var(--surface)] md:grid-cols-[80px_1fr] md:gap-6">
+            <div className="grid gap-3 rounded-lg border border-transparent px-2 py-5 transition-colors hover:border-[color:var(--border)] hover:bg-[color:var(--surface)] sm:px-4 sm:py-6 md:grid-cols-[80px_1fr] md:gap-6">
               <span className="pt-1 font-mono text-xs text-[color:var(--muted)]">
                 {p.year}
               </span>
-              <div>
-                <h3 className="flex items-center gap-2 font-serif text-2xl">
+              <div className="min-w-0">
+                <h3 className="flex flex-wrap items-center gap-x-2 gap-y-1 font-serif text-[22px] sm:text-2xl">
                   {p.title}
                   {href && (
                     <ArrowUpRight
@@ -29,7 +29,7 @@ export function Projects() {
                     />
                   )}
                 </h3>
-                <p className="mt-2 text-[15px] leading-relaxed text-[color:var(--muted)]">
+                <p className="mt-2 text-[14px] sm:text-[15px] leading-relaxed text-[color:var(--muted)]">
                   {p.description}
                 </p>
                 <ul className="mt-4 flex flex-wrap gap-2">

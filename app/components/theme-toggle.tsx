@@ -36,8 +36,8 @@ export function ThemeToggle() {
       suppressHydrationWarning
       style={{
         position: "fixed",
-        top: "20px",
-        right: "20px",
+        top: "16px",
+        right: "16px",
         zIndex: 50,
         width: "44px",
         height: "24px",

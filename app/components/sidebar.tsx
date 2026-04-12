@@ -1,49 +1,28 @@
 import Link from "next/link";
 import { socials } from "@/app/lib/data";
-
-const nav = [
-  { href: "#about", label: "About" },
-  { href: "#currently", label: "Currently" },
-  { href: "#projects", label: "Projects" },
-  { href: "#github", label: "GitHub" },
-  { href: "#writing", label: "Writing" },
-];
+import { SidebarNav } from "./sidebar-nav";
 
 export function Sidebar() {
   return (
-    <header className="lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-[42%] lg:flex-col lg:justify-between lg:py-24 py-16">
+    <header className="lg:sticky lg:top-0 lg:self-start lg:w-[42%] lg:py-24 pt-16 pb-0 sm:pt-20">
       <div>
-        <h1 className="font-serif text-5xl leading-[1.05] tracking-tight lg:text-6xl">
+        <h1 className="font-serif text-[40px] leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
           Paulius
           <br />
           Minialga
         </h1>
-        <p className="mt-4 text-lg text-foreground/80">
+        <p className="mt-4 text-base sm:text-lg text-foreground/80">
           Junior full-stack engineer.
         </p>
-        <p className="mt-2 max-w-xs text-base text-[color:var(--muted)]">
+        <p className="mt-2 max-w-xs text-[15px] sm:text-base text-[color:var(--muted)]">
           Building small, useful things in Amsterdam. Studying C/C++ at Codam
           (42 Network) on the side.
         </p>
 
-        <nav className="mt-16 hidden lg:block" aria-label="Sections">
-          <ul className="space-y-3">
-            {nav.map((item) => (
-              <li key={item.href}>
-                <a
-                  href={item.href}
-                  className="group inline-flex items-center gap-4 text-sm uppercase tracking-[0.18em] text-[color:var(--muted)] hover:text-foreground"
-                >
-                  <span className="h-px w-8 bg-[color:var(--muted)] transition-all group-hover:w-16 group-hover:bg-foreground" />
-                  {item.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        <SidebarNav />
       </div>
 
-      <ul className="mt-12 flex items-center gap-6 text-sm lg:mt-0">
+      <ul className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm lg:mt-12">
         <li>
           <Link
             href={socials.github}

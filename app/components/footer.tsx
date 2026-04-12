@@ -4,14 +4,14 @@ import { FadeIn } from "./fade-in";
 
 export function Footer() {
   return (
-    <footer id="contact" className="scroll-mt-24 py-24">
+    <footer id="contact" className="scroll-mt-24 py-10 lg:py-24">
       <FadeIn>
         <p className="mb-6 text-xs uppercase tracking-[0.22em] text-[color:var(--muted)]">
           Get in touch
         </p>
         <Link
           href={`mailto:${socials.email}`}
-          className="group inline-block font-serif text-4xl leading-tight tracking-tight md:text-6xl"
+          className="group inline-block max-w-full whitespace-nowrap font-serif text-[18px] leading-tight tracking-tight sm:text-4xl md:text-5xl lg:text-6xl"
         >
           <span className="bg-gradient-to-r from-foreground to-foreground bg-[length:100%_1px] bg-[position:0_100%] bg-no-repeat transition-all group-hover:text-[color:var(--accent)]">
             {socials.email}
