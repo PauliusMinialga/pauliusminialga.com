@@ -4,7 +4,7 @@ import { SidebarNav } from "./sidebar-nav";
 
 export function Sidebar() {
   return (
-    <header className="lg:sticky lg:top-0 lg:self-start lg:w-[42%] lg:py-24 pt-16 pb-0 sm:pt-20">
+    <header className="lg:sticky lg:top-0 lg:self-start lg:w-[42%] lg:py-24 lg:pb-0 pt-16 pb-[72px] sm:pt-20">
       <div>
         <h1 className="font-serif text-[40px] leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
           Paulius
