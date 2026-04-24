@@ -71,6 +71,7 @@ export const socials = {
   github: "https://github.com/PauliusMinialga",
   linkedin: "https://linkedin.com/in/paulius-minialga",
   email: "paulius.minialga@gmail.com",
+  cal: "https://cal.com/paulius-minialga-hcncho",
 };
 
 export const githubUsername = "PauliusMinialga";

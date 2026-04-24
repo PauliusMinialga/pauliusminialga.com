@@ -49,6 +49,15 @@ export function Sidebar() {
             Email
           </Link>
         </li>
+        <li>
+          <Link
+            href={socials.cal}
+            target="_blank"
+            className="text-[color:var(--muted)] hover:text-foreground"
+          >
+            Book a call
+          </Link>
+        </li>
       </ul>
     </header>
   );

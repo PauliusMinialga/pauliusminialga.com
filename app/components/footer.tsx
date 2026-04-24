@@ -21,6 +21,17 @@ export function Footer() {
           Currently open to junior and full-stack roles in Amsterdam. The
           fastest way to reach me is email &mdash; I reply within a day.
         </p>
+        <p className="mt-4 max-w-lg text-[15px] leading-relaxed text-[color:var(--muted)]">
+          Prefer a call?{" "}
+          <Link
+            href={socials.cal}
+            target="_blank"
+            className="underline underline-offset-4 decoration-[color:var(--muted)] transition-colors hover:text-foreground hover:decoration-foreground"
+          >
+            Book a slot
+          </Link>
+          .
+        </p>
         <p className="mt-16 font-mono text-[11px] uppercase tracking-[0.18em] text-[color:var(--muted)]">
           Built with Next.js, Tailwind, and a lot of coffee. Amsterdam, 2026.
         </p>
