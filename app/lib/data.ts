@@ -9,6 +9,14 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Scraping Lab",
+    description:
+      "A two-day deep dive into web scraping and where it meets the AI stack: a static scraper, a Playwright browser scraper with fingerprinting experiments, an LLM extraction + RAG pipeline, and an MCP server that lets an AI assistant scrape the web on its own.",
+    stack: ["TypeScript", "Playwright", "Claude API", "MCP"],
+    repo: "https://github.com/PauliusMinialga/scraping-lab",
+    year: "2026",
+  },
+  {
     title: "LinkedIn Job Poller",
     description:
       "A small Python tool I built to solve my own problem: get notified the moment a matching job is posted, so I can be one of the first 25 applicants. Polls LinkedIn's public guest endpoint on a cron, dedupes, and pings me via macOS notifications.",
@@ -48,12 +56,12 @@ export const currentlyItems: CurrentlyItem[] = [
   {
     label: "Job hunting",
     detail:
-      "Open to junior / full-stack roles in Amsterdam. Recently left Skylark after a year of shipping production MVPs.",
+      "Moving back to Vilnius at the end of July after several years in Amsterdam. Open to full-stack and frontend roles in Vilnius, or remote across the EU.",
   },
   {
-    label: "Studying",
+    label: "Learning",
     detail:
-      "C and C++ systems programming at Codam Coding College (42 Network), on the side.",
+      "Web scraping and the AI stack around it — LLM extraction, RAG, MCP. Built scraping-lab in two days to see how it all fits together.",
   },
   {
     label: "Building",

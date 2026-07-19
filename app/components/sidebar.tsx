@@ -12,11 +12,11 @@ export function Sidebar() {
           Minialga
         </h1>
         <p className="mt-4 text-base sm:text-lg text-foreground/80">
-          Junior full-stack engineer.
+          Full-stack engineer.
         </p>
         <p className="mt-2 max-w-xs text-[15px] sm:text-base text-[color:var(--muted)]">
-          Building small, useful things in Amsterdam. Studying C/C++ at Codam
-          (42 Network) on the side.
+          TypeScript by day, C/C++ foundations from Codam (42 Network).
+          Amsterdam &rarr; Vilnius, summer 2026.
         </p>
 
         <SidebarNav />

@@ -16,11 +16,14 @@ export function About() {
             something that runs in the real world.
           </p>
           <p>
-            On the side I study C and C++ systems programming at{" "}
+            Alongside that I completed the core curriculum at{" "}
             <span className="text-foreground">Codam Coding College</span> (42
-            Network) &mdash; a deliberate counterweight to the frontend
-            ecosystem, so I stay close to how things actually work beneath the
-            abstractions I use every day.
+            Network) &mdash; C and C++ systems programming, capped off with{" "}
+            <span className="text-foreground">webserv</span>, an HTTP/1.1
+            server built from scratch in C++ with a three-person team. My daily
+            stack is TypeScript &mdash; Next.js, React, Node &mdash; but those
+            years underneath the abstractions are why I trust myself with what
+            the frameworks are hiding.
           </p>
           <p>
             I like tools that are small, sharp, and genuinely useful. Most of

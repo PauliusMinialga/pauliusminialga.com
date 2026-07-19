@@ -17,14 +17,14 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "Paulius Minialga — Junior Full-Stack Engineer",
+  title: "Paulius Minialga — Full-Stack Engineer",
   description:
-    "Junior full-stack engineer based in Amsterdam. Shipping production web apps and studying C/C++ systems programming at Codam (42 Network).",
+    "Full-stack engineer (TypeScript / Next.js / Node) with C/C++ systems foundations from Codam (42 Network). Moving from Amsterdam to Vilnius, summer 2026.",
   metadataBase: new URL("https://pauliusminialga.com"),
   openGraph: {
-    title: "Paulius Minialga — Junior Full-Stack Engineer",
+    title: "Paulius Minialga — Full-Stack Engineer",
     description:
-      "Junior full-stack engineer based in Amsterdam. Shipping production web apps and studying C/C++ systems programming at Codam.",
+      "Full-stack engineer (TypeScript / Next.js / Node) with C/C++ systems foundations from Codam (42 Network). Moving from Amsterdam to Vilnius, summer 2026.",
     url: "https://pauliusminialga.com",
     siteName: "Paulius Minialga",
     locale: "en_US",
