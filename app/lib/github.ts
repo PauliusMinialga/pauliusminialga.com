@@ -113,7 +113,7 @@ export async function getGitHubSignals(): Promise<GitHubSignals | null> {
     const status = (err as { status?: number })?.status;
     if (status === 403 || status === 429) {
       console.warn(
-        "GitHub rate limit hit — set GITHUB_TOKEN for authenticated requests.",
+        "GitHub rate limit hit - set GITHUB_TOKEN for authenticated requests.",
       );
     } else {
       console.warn("GitHub fetch failed:", err);

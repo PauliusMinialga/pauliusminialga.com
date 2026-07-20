@@ -26,7 +26,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 Optional:
 
-- `GITHUB_TOKEN` — a read-only personal access token. Not required, but raises
+- `GITHUB_TOKEN` - a read-only personal access token. Not required, but raises
   the unauthenticated GitHub API rate limit for the live activity section.
 
 ## Structure

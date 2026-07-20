@@ -61,7 +61,7 @@ export const currentlyItems: CurrentlyItem[] = [
   {
     label: "Learning",
     detail:
-      "Web scraping and the AI stack around it — LLM extraction, RAG, MCP. Built scraping-lab in two days to see how it all fits together.",
+      "Web scraping and the AI stack around it - LLM extraction, RAG, MCP. Built scraping-lab in two days to see how it all fits together.",
   },
   {
     label: "Building",
@@ -71,7 +71,7 @@ export const currentlyItems: CurrentlyItem[] = [
   {
     label: "Researching",
     detail:
-      "Crypto trading strategies in Python — backtesting, data cleaning, and honest reporting of what doesn't work.",
+      "Crypto trading strategies in Python - backtesting, data cleaning, and honest reporting of what doesn't work.",
   },
 ];
 

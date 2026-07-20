@@ -19,7 +19,7 @@ export function Footer() {
         </Link>
         <p className="mt-8 max-w-lg text-[15px] leading-relaxed text-[color:var(--muted)]">
           Currently open to junior and full-stack roles in Amsterdam. The
-          fastest way to reach me is email &mdash; I reply within a day.
+          fastest way to reach me is email - I reply within a day.
         </p>
         <p className="mt-4 max-w-lg text-[15px] leading-relaxed text-[color:var(--muted)]">
           Prefer a call?{" "}

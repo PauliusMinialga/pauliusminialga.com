@@ -18,10 +18,10 @@ export function About() {
           <p>
             Alongside that I completed the core curriculum at{" "}
             <span className="text-foreground">Codam Coding College</span> (42
-            Network) &mdash; C and C++ systems programming, capped off with{" "}
+            Network) - C and C++ systems programming, capped off with{" "}
             <span className="text-foreground">webserv</span>, an HTTP/1.1
             server built from scratch in C++ with a three-person team. My daily
-            stack is TypeScript &mdash; Next.js, React, Node &mdash; but those
+            stack is TypeScript - Next.js, React, Node - but those
             years underneath the abstractions are why I trust myself with what
             the frameworks are hiding.
           </p>
